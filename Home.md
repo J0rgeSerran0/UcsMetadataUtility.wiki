@@ -96,5 +96,10 @@ The explanation of each property here is:
 * The **DescriptionText** property has the same effect that _FileNameText_ but for the _Description Metadata_ textbox
 * The **SeparatorBetweenFields** property is used by the _File Name Metadata_ textbox when we want to copy the result to the clipboard, so if you decide use the character `_` and in the _File Name Metadata_ textbox, for a WAV file name, you have the text `Hello World` for example, you will copy to the clipboard the text `Hello_World.WAV`
 
+## UCS Category List
+**UCS Metadata Utility** loads dynamically a file named ![](https://img.shields.io/static/v1?label=&message=UCSCategoryList.csv&color=9cf). This is a `CSV` file with the UCS official content.
+
+You can update, edit, add, replace, this file. **UCS Metadata Utility** will load in the startup always
+
 ## Little manual and screenshots
 [Access here for more details](Little-manual-and-screenshots)
