@@ -1,7 +1,10 @@
 # Little manual and screenshots
 
-## Home Screen
-![Home Screen](../tree/main/images/Screen_01.png)
 
-https://github.com/J0rgeSerran0/UcsMetadataUtility/wiki/_new
-https://github.com/J0rgeSerran0/UcsMetadataUtility/tree/main/images
+
+## Home Screen
+![Home Screen](https://github.com/J0rgeSerran0/UcsMetadataUtility/blob/main/images/Screen_01.png?raw=true)
+
+## Search Screen
+![Search Screen](https://github.com/J0rgeSerran0/UcsMetadataUtility/blob/main/images/Screen_02.png?raw=true)
+
