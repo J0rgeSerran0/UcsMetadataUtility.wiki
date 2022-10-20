@@ -31,5 +31,70 @@ If executing the command you get the error `Unhandled exception. System.IO.IOExc
 
 Something like ![](https://img.shields.io/static/v1?label=&message=dotnet&nbsp;UcsMetadataUtility.dll&nbsp;--urls=http://localhost:port&color=9cf) where *port* is a different default port (5000), as for example *`dotnet UcsMetadataUtility.dll --urls=http://localhost:5004`*
 
+## Creating a batch file to run UCS Metadata Utility
+Is possible to create a batch file to simplify the execution of _UCS Metadata Utility_
+
+### Windows
+* Create a **.bat** file and add the next content
+
+```yaml
+cd C:\UcsMetadataUtility\
+start http://localhost:5000/
+dotnet UcsMetadataUtility.dll 
+```
+
+> Note: change the path, or the port, as is explained in this document
+
+### macOS
+* Create a **.sh** file and add the next content
+
+```yaml
+#!/bin/bash
+cd /UcsMetadataUtility/
+open "http://localhost:5004/" 
+dotnet UcsMetadataUtility.dll --urls=http://localhost:5004
+```
+
+> Note: change the path, or the port, as is explained in this document
+
+## Settings for UCS Metadata Utility
+UCS Metadata Utility has a settings file named ![](https://img.shields.io/static/v1?label=&message=appsettings.json&color=9cf)
+
+You can edit this file to change some settings that the App uses, and other indirect feature is that you can change these values in runtime. To refresh the values, you will have to refresh the _Home_ page only
+
+The JSON file has a content similar to the next one:
+
+```json
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "UCSMetadata": {
+    "FileNameText": "",
+    "DescriptionText": "",
+    "SeparatorBetweenFields": "_"
+  }
+}
+```
+
+Here, the relevant part is the next one:
+
+```json
+"UCSMetadata": {
+  "FileNameText": "",
+  "DescriptionText": "",
+  "SeparatorBetweenFields": "_"
+}
+```
+
+The explanation of each property here is:
+* The **FileNameText** property is a text that will appear in the _File Name Metadata_ textbox each time that you decide to clean the File Name part, or refresh the **Home** page
+* The **DescriptionText** property has the same effect that _FileNameText_ but for the _Description Metadata_ textbox
+* The **SeparatorBetweenFields** property is used by the _File Name Metadata_ textbox when we want to copy the result to the clipboard, so if you decide use the character `_` and in the _File Name Metadata_ textbox, for a WAV file name, you have the text `Hello World` for example, you will copy to the clipboard the text `Hello_World.WAV`
+
 
 
