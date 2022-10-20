@@ -1,4 +1,3 @@
-# Little manual and screenshots
 
 
 
