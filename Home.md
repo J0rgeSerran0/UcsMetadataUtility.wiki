@@ -61,7 +61,7 @@ dotnet UcsMetadataUtility.dll --urls=http://localhost:5004
 ## Settings for UCS Metadata Utility
 UCS Metadata Utility has a settings file named ![](https://img.shields.io/static/v1?label=&message=appsettings.json&color=9cf)
 
-You can edit this file to change some settings that the App uses, and other indirect feature is that you can change these values in runtime. To refresh the values, you will have to refresh the _Home_ page only
+You can edit this file to change some settings that the App uses. Other indirect feature is that you can change these values in runtime. To refresh the values, you will have to refresh the _Home_ page only
 
 The JSON file has a content similar to the next one:
 
