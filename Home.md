@@ -11,7 +11,7 @@ You should install
 > <a href="https://dotnet.microsoft.com/en-us/download/dotnet/6.0" target="_blank">![](https://img.shields.io/static/v1?label=&message=ASP.NET&nbsp;Core&nbsp;Runtime&nbsp;6.0.x&color=dfa)</a>
 
 ## Installation
-Download the zip file that contains the App of the last version, and uncompress it in a folder of your computer
+Download the zip file that contains the App with the last version, and uncompress it in a folder of your computer
 
 > <a href="https://github.com/J0rgeSerran0/UcsMetadataUtility/releases">![](https://img.shields.io/static/v1?label=&message=Releases&color=9cf)</a>
 
